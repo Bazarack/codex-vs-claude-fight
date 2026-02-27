@@ -1,0 +1,21 @@
+framework:
+    secret: '%env(APP_SECRET)%'
+    http_method_override: false
+    handle_all_throwables: true
+
+    php_errors:
+        log: true
+
+    serializer:
+        enabled: true
+
+    validation:
+        enabled: true
+
+    uid:
+        default_uuid_version: 7
+        time_based_uuid_version: 7
+
+    cache:
+        app: cache.adapter.redis
+        default_redis_provider: '%env(REDIS_URL)%'
